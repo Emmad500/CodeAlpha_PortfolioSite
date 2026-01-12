@@ -1,0 +1,118 @@
+<!-- Project 3: Build your own Portfolio Site -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emad | AI & Software Developer</title>
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
+    <nav class="navbar">
+        <div class="logo">Emad<span>.dev</span></div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-btn"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <section id="home" class="hero hidden">
+        <div class="hero-content">
+            <h3>Hello, I am</h3>
+            <h1>Emad</h1>
+            <h3>And I am a <span class="text-highlight typing-text"></span></h3>
+            <p>Transitioning into AI/ML Engineering. Building the future with Python and Web Technologies</p>
+            
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+            
+            <a href="#contact" class="btn">Contact Me</a>
+            <a href="resume.pdf" download class="btn">Download CV</a>
+        </div>
+
+        <div class="hero-img">
+            <img src="my-photo.png" alt=""> 
+        </div>
+    </section>
+    
+    <section id="about" class="about hidden">
+        <h2 class="heading">About <span>Me</span></h2>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Full Stack & AI Enthusiast</h3>
+                <p>I am a passionate developer with a strong foundation in software development. Currently, I am expanding my expertise into Artificial Intelligence and Machine Learning. I love solving complex problems and building efficient systems.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills hidden">
+        <h2 class="heading">My <span>Skills</span></h2>
+        <div class="skills-container">
+            <div class="skill-box"><i class="fab fa-python"></i><h3>Python</h3></div>
+            <div class="skill-box"><i class="fab fa-js"></i><h3>Javascript</h3></div>
+            <div class="skill-box"><i class="fas fa-brain"></i><h3>Machine Learning</h3></div>
+            <div class="skill-box"><i class="fas fa-brain"></i><h3>AI</h3></div>
+            <div class="skill-box"><i class="fas fa-database"></i><h3>Data Structure</h3></div>
+            <div class="skill-box"><i class="fab fa-html5"></i><h3>HTML/CSS</h3></div>
+            <div class="skill-box"><i class="fab fa-react"></i><h3>Web Dev</h3></div>
+
+        </div>
+    </section>
+
+    <section id="projects" class="portfolio hidden">
+        <h2 class="heading">Latest <span>Projects</span></h2>
+        <div class="portfolio-container">
+            <div class="portfolio-box">
+                <div class="layer">
+                    <h4>Project Alpha</h4>
+                    <p>AI Personal Assistant (In Progress).</p>
+                </div>
+            </div>
+            <div class="portfolio-box">
+                <div class="layer">
+                    <h4>Patreon Clone</h4>
+                    <p>Full Stack Patreon Clone using MERN Stack.</p>
+                </div>
+            </div>
+            <div class="portfolio-box">
+                <div class="layer">
+                    <h4>Image Gallery</h4>
+                    <p>Responsive Image Gallery with Lightbox.</p>
+                </div>
+            </div>
+            <div class="portfolio-box">
+                <div class="layer">
+                    <h4>Music Player</h4>
+                    <p>JS based Audio Player with playlist support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact hidden">
+        <h2 class="heading">Contact <span>Me</span></h2>
+        <form action="#">
+            <div class="input-box">
+                <input type="text" placeholder="Full name">
+                <input type="email" placeholder="Email address">
+            </div>
+        <textarea id="" cols="30" rows="10" placeholder="Your message"></textarea>
+        <input type="submit" value="Send Message" class="btn" style="width: auto; cursor: pointer;">
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p>Copyright &copy; 2025 Emad | All Rights Reserved</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

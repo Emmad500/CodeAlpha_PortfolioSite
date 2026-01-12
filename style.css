@@ -1,0 +1,518 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    scroll-behavior: smooth;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Scroll Animation Classes */
+.hidden {
+    opacity: 0;
+    filter: blur(5px);
+    transform: translateY(50px);
+    transition: all 1s ease-out;
+}
+
+.show {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+}
+
+/* Staggered animation for children if needed */
+.show:nth-child(2) { transition-delay: 200ms; }
+.show:nth-child(3) { transition-delay: 400ms; }
+
+:root{
+    --bg-color: #1f242d;
+    --second-bg-color: #323946;
+    --text-color: #fff;
+    --main-color: #0ef; /* Neon Cyan for Tech Vibe */
+}
+
+body{
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+section{
+    min-height: auto;
+    padding: 6rem 8% 6rem;
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1.2em 8%;
+    background: var(--bg-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.nav-links{
+    display: flex;
+    list-style: none;
+}
+
+.logo{
+    font-size: 1.5rem;
+    color: var(--text-color);
+    font-weight: 600;
+    cursor: default;
+}
+
+.logo span{
+    color: var(--main-color);
+}
+
+.nav-links a{
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--text-color);
+    margin-left: 2.5rem;
+    transition: 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active{
+    color: var(--main-color);
+}
+
+.menu-btn{
+    font-size: 3.6rem;
+    color: var(--text-color);
+    display: none;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: row;       
+    justify-content: space-between; 
+    align-items: center;      
+    min-height: 100vh;
+    padding: 10rem 8% 2rem;    
+}
+
+.hero-content{
+    max-width: 600px;
+    text-align: left;
+}
+
+.hero-content h3{
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-color);
+}
+
+.hero-content h1{
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 10px 0;
+    color: var(--text-color);
+}
+
+.text-highlight{
+    color: var(--main-color);
+}
+
+/* Typing Effect Cursor */
+.typing-text::after {
+    content: '|';
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+.hero-content p{
+    font-size: 1.1rem;
+    margin: 20px 0 30px;
+    line-height: 1.6;
+}
+
+.social-icons a{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    background: transparent;
+    border: 0.2rem solid var(--main-color);
+    border-radius: 50%;
+    font-size: 1.2rem;
+    color: var(--main-color);
+    margin: 1rem 1rem 2rem 0;
+    transition: 0.5s ease;
+}
+
+.social-icons a:hover{
+    background: var(--main-color);
+    color: var(--second-bg-color);
+    transform: translateY(-0.2rem);
+    box-shadow: 0 0 1rem var(--main-color);
+}
+
+.btn{
+    display: inline-block;
+    padding: 12px 28px;
+    background: var(--main-color);
+    border-radius: 40px;
+    box-shadow: 0 0 10px var(--main-color);
+    font-size: 16px;
+    color: var(--second-bg-color) !important;
+    font-weight: 600;
+    margin-right: 10px;
+    border: 2px solid var(--main-color);
+    transition: 0.3s ease;
+}
+
+.btn:hover{
+    background: transparent;
+    color: var(--main-color) !important;
+    box-shadow: none;
+}
+
+/* Styles for your Image Container? */
+.hero-img{
+    width: 350px;
+    height: 350px;
+    background: radial-gradient(var(--main-color), transparent 70%); /* Cool Glow effect behind image */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 20px var(--main-color); /* Glow effect */
+}
+
+.hero-img img{
+    width: 90%;
+    border-radius: 50%;
+    border: .2rem solid var(--main-color);
+
+}
+
+/* About and Skills Section */
+.about{
+    /* text-align: center; *
+    /* background: var(--second-bg-color); */
+    background: var(--second-bg-color);
+}
+
+.heading{
+    text-align: center;
+    font-size: 2.7rem;
+    margin-bottom: 3rem;
+}
+
+.heading span{
+    color: var(--main-color);
+}
+
+.about .heading{
+    margin-bottom: 2rem;
+}
+
+.about-content{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.about-text{
+    max-width: 800px;
+    font-size: 1.1rem;
+}
+
+.about-text h3{
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--text-color);
+}
+
+.about-text p{
+    font-size: 1.1rem;
+    /* margin-bottom: 2rem; */
+    max-width: 800px;        /* Prevents text from stretching too wide */
+    margin: 0 auto;          /* Ensures the block stays in the middle */
+    line-height: 1.6;
+}
+
+/* Skills Section */
+.skills{
+    background: var(--bg-color);
+}
+
+.skills .heading{
+    text-align: center;
+    font-size: 2.7rem;
+    margin-bottom: 3rem;
+}
+
+.skills-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    justify-content: center;
+}
+
+.skill-box{
+    background: var(--second-bg-color);
+    padding: 3rem 2rem;
+    border-radius: 2rem;
+    text-align: center;
+    border: .2rem solid var(--second-bg-color);
+}
+
+.skill-box:hover{
+    border-color: var(--main-color);
+    transform: scale(1.02);
+}
+
+.skill-box i{
+    font-size: 4rem;
+    color: var(--main-color);
+    margin-bottom: 1rem;
+}
+
+.skill-box h3{
+    font-size: 1rem;
+}
+
+/* === Projects/Portfolio Section === */
+.portfolio{
+    background: var(--second-bg-color);
+}
+
+.portfolio-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    align-items: center;
+    gap: 2.5rem;
+}
+
+.portfolio-box{
+    position: relative;
+    border-radius: 2rem;
+    box-shadow: 0 0 1rem var(--bg-color);
+    overflow: hidden;
+    display: flex;
+    /* CHANGE: Removed fixed height to let content fit, or keep 300px if you prefer uniform boxes */
+    height: 300px; 
+    background: var(--second-bg-color); /* Darker Grey background */
+    border: 1px solid var(--bg-color);
+}
+
+.portfolio-box .layer{
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), var(--main-color));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 0 4rem;
+    transition: 0.4s ease;
+}
+
+.portfolio-box:hover .layer{
+    background: linear-gradient(rgba(0,0,0,0.2), var(--main-color)); /* Brighter visibility on hover */
+}
+
+.portfolio-box .layer h4{
+    font-size: 1.5rem;
+    color: #fff;
+    margin-bottom: 1rem;
+    text-shadow: 0 0 5px #000; /* Adds shadow to read text better */
+}
+
+.portfolio-box .layer p{
+    font-size: 0.9rem;
+    color: #fff;
+    font-weight: 500;
+}
+
+/* === Contact Section === */
+.contact{
+    background: var(--bg-color);
+    font-family: 'Poppins', sans-serif;
+}
+
+.contact form{
+    max-width: 60rem;
+    margin: 1rem auto;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.contact form .input-box{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.contact form .input-box input,
+.contact form textarea{
+    width: 100%;
+    padding: 1rem;
+    font-size: 1rem;
+    color: var(--text-color);
+    background: var(--second-bg-color);
+    border-radius: 0.5rem;
+    margin: 0.5rem 0;
+    resize: none;
+}
+
+.contact form .input-box input{
+    width: 49%;
+}
+
+.contact form textarea{
+    height: 200px;
+}
+
+.contact form .btn {
+    margin-top: 1.2rem; /* Pushes the button down */
+    cursor: pointer;
+}
+
+/* Footer */
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 8%;
+    background: var(--second-bg-color);
+}
+
+@media(max-width: 768px){
+    .menu-btn{
+        display: block;
+        cursor: pointer;
+    }
+
+    .menu-btn i{
+        font-size: 1.8rem;
+       color: var(--text-color);
+    }
+
+    .navbar {
+    padding: 1rem 8%;
+}
+
+    .navbar .nav-links{
+        display: block;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 1rem 3%;
+        background: var(--bg-color);
+        border-top: 0.1rem solid rgba(0,0,0,0.2);
+        
+        /* Animation: Scale from top right */
+        transform-origin: top right;
+        transform: scale(0);
+        opacity: 0;
+        transition: all 0.4s ease;
+    }
+
+    .navbar .nav-links.active{
+        transform: scale(1);
+        opacity: 1;
+    }
+    .nav-links a{
+        display: block;
+        font-size: 1.5rem;
+        margin: 2rem 0;
+        text-align: center;
+    }
+
+    /* STACK HERO ON MOBILE */
+    .hero{
+        flex-direction: column-reverse;
+        /* justify-content: center; */
+        padding-top: 8rem;
+        height: auto;
+        min-height: auto;
+        padding-bottom: 4rem;
+    }
+
+    .hero-content {
+        max-width: 100%;
+        text-align: center;
+     /* padding: 0 1rem; */
+    }
+
+    .hero-img{
+        width: 220px;
+        height: 220px;
+        margin-bottom: 3rem;
+        margin-top: 2rem;
+    }
+
+    .hero-content .btn {
+        margin-bottom: 1rem; /* Adds gap when they wrap */
+        width: 80%;          
+    }
+
+    .skills .heading {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 3rem;
+ }
+
+    .portfolio-container{
+        grid-template-columns: 1fr;
+    }
+
+    .contact form .input-box {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        flex-direction: column;
+   }
+
+   .contact form .input-box input {
+        width: 100%;
+   }
+}
+
+    @media (max-width: 450px) {
+
+    .hero-content h1 {
+        font-size: 2.5rem; /* Prevents "Emad" from being huge */
+     } 
+    .heading {
+        font-size: 2.2rem; /* Fixes "Latest Projects" wrapping */
+    }
+ } 
+
+
+
+
+
+
+
+
+
+
+
+
