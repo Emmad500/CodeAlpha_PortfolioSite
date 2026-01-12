@@ -3,7 +3,7 @@
 This is my personal portfolio website, built to showcase my skills, projects, and journey as a Software Developer and Aspiring AI Engineer. This project was developed during my internship at **CodeAlpha**.
 
 ## 🚀 Live Demo
-[Insert Link to Live Demo Here]
+[Live Demo](https://emmad500.github.io/CodeAlpha_PortfolioSite/)
 
 ## 🛠️ Technologies Used
 *   **HTML5**: Semantic structure and layout.
@@ -30,8 +30,8 @@ This is my personal portfolio website, built to showcase my skills, projects, an
 
 ## 📬 Contact
 Feel free to reach out to me for collaborations or just a friendly hello!
-*   **LinkedIn**: [Your LinkedIn Profile]
-*   **Email**: [Your Email Address]
+*   **LinkedIn**: [https://www.linkedin.com/in/emad-raza-3b9293263/](https://www.linkedin.com/in/emad-raza-3b9293263/)
+*   **Email**: [emmadtechinfo@gmail.com](mailto:emmadtechinfo@gmail.com)
 
 ---
 *Built by Emad.*
